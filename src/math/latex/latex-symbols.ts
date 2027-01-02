@@ -896,7 +896,15 @@ export const EXTENSIBLE_ARROWS: Readonly<Record<string, string>> = {
     xmapsto: "↦",
     xhookrightarrow: "↪",
     xhookleftarrow: "↩",
+    xleftharpoonup: "↼",
+    xleftharpoondown: "↽",
     xrightharpoonup: "⇀",
+    xrightharpoondown: "⇁",
     xrightleftharpoons: "⇌",
+    xleftrightharpoons: "⇋",
+    xtwoheadrightarrow: "↠",
+    xtwoheadleftarrow: "↞",
+    xtofrom: "⇄",
+    xlongequal: "=",
 };
 /* cspell:enable */
